@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/maintenance.html",
+      "status": 503,
+      "headers": {
+        "Retry-After": "259200",
+        "Cache-Control": "no-store"
+      }
+    }
+  ]
+}
